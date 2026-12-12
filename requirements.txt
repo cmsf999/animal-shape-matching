@@ -1,19 +1,28 @@
+# Mouse Schape Matching Project - Project Requirements
+
+
 # Core scientific computing
-# numpy
-# scipy
+numpy
+scipy
+pandas
 
 # Computer vision
-# opencv-python
+opencv-python
+scikit-image
 
 # 3D geometry processing
-# trimesh
-# open3d
+trimesh
+open3d
 
 # Visualization
-# matplotlib
+matplotlib
+
+# Machine learning / pose estimation (for later use)
+# torch
+# torchvision
 
 # Testing
-# pytest
+pytest
 
 # Interactive experiments
-# jupyter
+jupyter

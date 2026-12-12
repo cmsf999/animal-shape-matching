@@ -70,3 +70,35 @@ Original datasets are not included in this repository.
 
 Work in progress — research, feasibility analysis, and
 methodological development.
+
+## Installation
+
+### Requirements
+- Python 3.11
+- Git
+
+### 1. Clone the repository
+
+git clone https://github.com/USERNAME/mouse-shape-matching.git
+
+cd mouse-shape-matching
+
+### 2. Create a virtual environment
+
+python -m venv .venv
+
+### 3. Activate the environment
+
+Windows (PowerShell):
+
+.venv\Scripts\Activate.ps1
+
+Linux/macOS:
+
+source .venv/bin/activate
+
+### 4. Install dependencies
+
+python -m pip install --upgrade pip
+
+pip install -r requirements.txt
